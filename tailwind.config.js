@@ -4,7 +4,12 @@ export default {
     './index.html', './src/**/*.{vue,js,ts,jsx,tsx}'
   ],
   theme: {
-    extend: {},
+    extend: {
+      fontFamily: {
+        'poppins': ['Poppins-SemiBold', 'sans-serif'],
+        'poppins-MediumItalic': ['Poppins-MediumItalic', 'sans-serif'],
+      },
+    },
   },
   plugins: [],
 }

@@ -17,7 +17,9 @@
 <div class="relative sm:flex sm:justify-center sm:items-center min-h-screen bg-dots-darker bg-center bg-gray-100 dark:bg-dots-lighter dark:bg-gray-900 selection:bg-red-500 selection:text-white p-5">
 
 <div>
-    <h1 class="text-3xl text-center m-3 text-gray-900 dark:text-gray-300 font-bold">All Products</h1>
+    <h1 class="text-3xl text-center m-3 text-gray-900 dark:text-gray-300 font-poppins">All Products</h1>
+    <h1 class="text-3xl text-center m-3 text-gray-900 dark:text-gray-300 font-poppins-MediumItalic">All Products</h1>
+
     <hr class="border-gray-400 mb-5">
     <!-- <x-input wire:model.live="search" type="text" class="my-5 min-w-full"  placeholder="Search Product" />  -->
     <button v-on:click="openModal" class="mb-5 text-white bg-green-700 hover:bg-green-800 focus:ring-4 focus:outline-none focus:ring-green-300 font-medium rounded-lg text-sm w-full sm:w-auto px-5 py-2.5 text-center dark:bg-green-600 dark:hover:bg-green-700 dark:focus:ring-green-800">Create New Product</button>
